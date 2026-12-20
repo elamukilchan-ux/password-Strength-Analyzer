@@ -30,7 +30,7 @@ The Password Strength Analyzer is a Python-based cybersecurity project developed
 1. Install Python 3.12.
 2. Install Streamlit:
 
-   pip install streamlit
+   pip install -r requirements.txt
 
 3. Open the project folder in the terminal.
 4. Run:
